@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141B3D"/>
+      <stop offset="1" stop-color="#0B1027"/>
+    </linearGradient>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#059669"/></linearGradient>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+    <linearGradient id="c4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FB7185"/><stop offset="1" stop-color="#E11D48"/></linearGradient>
+    <linearGradient id="c5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FCD34D"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .card { opacity: 0; animation: rise .8s ease-out forwards; }
+    .k2 { animation-delay: .15s; } .k3 { animation-delay: .3s; } .k4 { animation-delay: .45s; } .k5 { animation-delay: .6s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    .bar { animation: glow 3s ease-in-out infinite; }
+    @keyframes glow { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    .t { font-size: 19px; font-weight: 700; fill: #F1F5F9; }
+    .s { font-size: 13.5px; fill: #94A3B8; }
+  </style>
+
+  <!-- card template: 224 wide, gap 20, start x=4 -->
+  <g class="card">
+    <g transform="translate(4,10)">
+      <rect width="224" height="228" rx="16" fill="url(#card)" stroke="#2A3470"/>
+      <rect class="bar" x="16" y="0" width="192" height="3" rx="1.5" fill="url(#c1)"/>
+      <circle cx="44" cy="58" r="26" fill="url(#c1)" opacity="0.18"/>
+      <g stroke="url(#c1)" stroke-width="2.5" fill="none" stroke-linecap="round">
+        <rect x="30" y="44" width="28" height="28" rx="6"/>
+        <path d="M36 44v-6M44 44v-6M52 44v-6M36 78v-6M44 78v-6M52 78v-6M30 50h-6M30 58h-6M30 66h-6M58 50h6M58 58h6M58 66h6"/>
+        <circle cx="44" cy="58" r="5"/>
+      </g>
+      <text class="t" x="22" y="122">AI &amp; Agents</text>
+      <text class="s" x="22" y="152">LLM apps, AgentOps,</text>
+      <text class="s" x="22" y="172">OpenAI · Anthropic ·</text>
+      <text class="s" x="22" y="192">Hugging Face</text>
+    </g>
+  </g>
+
+  <g class="card k2">
+    <g transform="translate(248,10)">
+      <rect width="224" height="228" rx="16" fill="url(#card)" stroke="#2A3470"/>
+      <rect class="bar" x="16" y="0" width="192" height="3" rx="1.5" fill="url(#c2)"/>
+      <circle cx="44" cy="58" r="26" fill="url(#c2)" opacity="0.18"/>
+      <g stroke="url(#c2)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="24" y="42" width="40" height="32" rx="5"/>
+        <path d="M31 53l6 5-6 5M41 64h12"/>
+      </g>
+      <text class="t" x="22" y="122">Linux &amp; Hardening</text>
+      <text class="s" x="22" y="152">SUSE · Red Hat</text>
+      <text class="s" x="22" y="172">CIS benchmarks,</text>
+      <text class="s" x="22" y="192">enterprise admin</text>
+    </g>
+  </g>
+
+  <g class="card k3">
+    <g transform="translate(492,10)">
+      <rect width="224" height="228" rx="16" fill="url(#card)" stroke="#2A3470"/>
+      <rect class="bar" x="16" y="0" width="192" height="3" rx="1.5" fill="url(#c3)"/>
+      <circle cx="44" cy="58" r="26" fill="url(#c3)" opacity="0.18"/>
+      <path d="M30 70h30a10 10 0 0 0 0-20 14 14 0 0 0-27-3 9 9 0 0 0-3 23z" stroke="url(#c3)" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+      <text class="t" x="22" y="122">Cloud</text>
+      <text class="s" x="22" y="152">Microsoft Azure</text>
+      <text class="s" x="22" y="172">Oracle Cloud (OCI)</text>
+      <text class="s" x="22" y="192">architecture &amp; ops</text>
+    </g>
+  </g>
+
+  <g class="card k4">
+    <g transform="translate(736,10)">
+      <rect width="224" height="228" rx="16" fill="url(#card)" stroke="#2A3470"/>
+      <rect class="bar" x="16" y="0" width="192" height="3" rx="1.5" fill="url(#c4)"/>
+      <circle cx="44" cy="58" r="26" fill="url(#c4)" opacity="0.18"/>
+      <g stroke="url(#c4)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M44 38l16 6v12c0 10-7 17-16 20-9-3-16-10-16-20V44z"/>
+        <path d="M37 57l5 5 9-10"/>
+      </g>
+      <text class="t" x="22" y="122">Cybersecurity</text>
+      <text class="s" x="22" y="152">Secure-by-default</text>
+      <text class="s" x="22" y="172">systems, threat</text>
+      <text class="s" x="22" y="192">awareness</text>
+    </g>
+  </g>
+
+  <g class="card k5">
+    <g transform="translate(980,10)">
+      <rect width="216" height="228" rx="16" fill="url(#card)" stroke="#2A3470"/>
+      <rect class="bar" x="16" y="0" width="184" height="3" rx="1.5" fill="url(#c5)"/>
+      <circle cx="44" cy="58" r="26" fill="url(#c5)" opacity="0.18"/>
+      <g stroke="url(#c5)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="30" y="38" width="28" height="38" rx="4"/>
+        <path d="M37 50h14M37 58h14M37 66h8"/>
+      </g>
+      <text class="t" x="22" y="122">GRC &amp; Compliance</text>
+      <text class="s" x="22" y="152">Governance, risk</text>
+      <text class="s" x="22" y="172">and compliance</text>
+      <text class="s" x="22" y="192">frameworks</text>
+    </g>
+  </g>
+</svg>
